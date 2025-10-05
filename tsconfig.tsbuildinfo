@@ -1,0 +1,1 @@
+{"root":["./eslint.config.mjs","./nuxt.config.ts","./postcss.config.js","./tailwind.config.js","./app/app.vue","./app/app.vue.js","./app/composables/useweather.ts","./app/pages/index.vue","./app/pages/index.vue.js"],"errors":true,"version":"5.9.3"}
